@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="PixelPolys - An interactive shape falling game built with Pixi.js">
+    <title>PixelPolys - Shape Cascade Game</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pixi.js/7.3.2/pixi.min.js"></script>
+</head>
+<body>
+    <div id="game-container">
+        <div id="stats-panel">
+            <div class="stat-item">
+                <span class="stat-label">Shapes:</span>
+                <span id="shape-count" class="stat-value">0</span>
+            </div>
+            <div class="stat-item">
+                <span class="stat-label">Area:</span>
+                <span id="shape-area" class="stat-value">0 px²</span>
+            </div>
+        </div>
+        
+        <div id="canvas-wrapper"></div>
+        
+        <div id="controls-panel">
+            <div class="control-group">
+                <label>Generation Rate</label>
+                <div class="button-group">
+                    <button id="decrease-rate" class="control-btn" aria-label="Decrease generation rate">-</button>
+                    <span id="rate-value" class="control-value">1.0/s</span>
+                    <button id="increase-rate" class="control-btn" aria-label="Increase generation rate">+</button>
+                </div>
+            </div>
+            
+            <div class="control-group">
+                <label>Gravity</label>
+                <div class="button-group">
+                    <button id="decrease-gravity" class="control-btn" aria-label="Decrease gravity">-</button>
+                    <span id="gravity-value" class="control-value">2.0</span>
+                    <button id="increase-gravity" class="control-btn" aria-label="Increase gravity">+</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/config.js"></script>
+    <script type="module" src="js/shapes/Shape.js"></script>
+    <script type="module" src="js/shapes/ShapeFactory.js"></script>
+    <script type="module" src="js/managers/ShapeManager.js"></script>
+    <script type="module" src="js/managers/UIManager.js"></script>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
+
